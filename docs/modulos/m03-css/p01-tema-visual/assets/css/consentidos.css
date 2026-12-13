@@ -244,6 +244,17 @@ body > header a {
   color: var(--cabecera-texto);
 }
 
+body > header > a[href] {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e2);
+  text-decoration: none;
+}
+
+body > header > a[href]:hover {
+  text-decoration: underline;
+}
+
 /* Datos del estudiante: el <p> que es hijo directo del <header>
    (el subtítulo del sitio va dentro del <hgroup>, no aquí).
    margin-inline-start: auto lo empuja al extremo opuesto del logotipo. */
